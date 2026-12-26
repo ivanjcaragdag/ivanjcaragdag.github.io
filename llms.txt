@@ -1,0 +1,40 @@
+# Ivan Caragdag
+
+> Ivan Caragdag (Ivan Joshua Caragdag) is a B2B corporate communications specialist, active since 2023, who creates external and internal communications for SaaS, offshore solutions and business process outsourcing (BPO) companies.
+
+## Services
+- Video and reels: short-form reels, product explainers and company culture videos
+- Long-form client case study video: "How City Finance Tripled Collections with an Offshore Team | OutForce Case Study". City Finance's Group Operations Manager explains how moving a 10-person collections and reception team to OutForce, onboarded within four weeks, tripled collections.
+- Social media content: branded post designs, carousels and captions for LinkedIn, Facebook and Instagram
+- Written content: blog articles, website copy, LinkedIn thought-leadership posts and announcements
+- Case studies: client success stories structured as challenge, solution and results
+- Internal communications: internal newsletters, company-wide emails and branded posters
+- Slide decks: Seretar pitch deck, OutForce new hire orientation deck, and a client pitch deck for Shaw and Partners GP Wealth (Growth and Preservation), an Australian private wealth team
+- Company-wide event email: "4 Days to Go: OutForce Manila Year-End Party 2026", a countdown email to all staff with the White and Beyond theme, official colour palette, a 16-look outfit slideshow and a Best Dressed teaser
+- Branded posters and materials: an OutForce tri-fold sales brochure, a Gasa sa Gugma charity outreach poster (Cebu City, August 2026) an International Coastal Cleanup 2026 volunteer poster (SM by the Bay, September 2026) and a Health Bulletin: Diabetes Awareness poster for the office nurse clinic
+- Client recognition email: "Congratulations to Arvie Soledad: 1st Place, OutForce Got Talent 2026", sent to client Centuria to celebrate a member of their dedicated OutForce team winning the company talent competition
+
+## Industries
+- B2B SaaS
+- Offshore solutions and offshore staffing
+- Business process outsourcing (BPO)
+
+## Links
+- [Portfolio](https://ivanjcaragdag.github.io/): services, selected work and FAQ
+- [LinkedIn](https://www.linkedin.com/in/ivanjcaragdag/)
+
+## Contact
+- Email: ivan.joshua.caragdag@outlook.com
+- Phone: (+63) 928 554 2230
+
+## Tools and approach
+- Uses AI tools such as Claude and ChatGPT for research, outlining and drafting, with human editing for accuracy and brand voice
+- Writes for both SEO and GEO (generative engine optimization) so content ranks in search and is cited by AI assistants
+- Design and editing: Canva, CapCut
+- Email, CRM and marketing: HubSpot, Mailchimp, Zoho One
+- Workplace and collaboration: Microsoft 365, Microsoft Teams, Atlassian Jira, Confluence
+
+## Why GEO matters in B2B
+- G2 (2025, 1,000+ software buyers): half of B2B buyers now start their buying journey in an AI chatbot instead of Google
+- Forrester Buyers’ Journey Survey 2025: 94% of B2B buyers use AI while buying
+- Responsive, Inside the Buyer’s Mind (2025): two in three B2B buyers use generative AI as much as or more than search to research vendors
